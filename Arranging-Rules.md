@@ -8,6 +8,10 @@ The following features measure the quality of a specific voicing of a chord.
 
 A voicing which does not use all the notes in the chord is forbidden.
 
+### Bass must use legal note of chord
+
+In major chords, the bass part must be on the root or fifth. In minor chords, it must be on the root, third, or fifth.
+
 ### Tenor likes to be highest note
 
 Voicings in which the tenor is lower than the lead or baritone are dispreferred, with a penalty of `tenorCrossing` (default -10).
