@@ -1,4 +1,4 @@
-The program implements a number of constraints and preferences on voicings and voice leadings, which are explained below.
+The program implements a number of constraints and preferences on voicings and voice leadings, which are explained below. These rules are just a first step, and will be extended in the future.
 
 ## Voicings
 
