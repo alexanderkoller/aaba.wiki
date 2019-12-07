@@ -34,7 +34,7 @@ clefs:
 This configuration file specifies the following things:
 * The "arranger" string which will be printed at the top of the sheet music.
 * The scores for the different [arranging rules](https://github.com/alexanderkoller/aaba/wiki/Arranging-Rules).
-* The voice parts in the arrangement with their ranges, in the order Tenor -> Lead -> Baritone -> Bass.
+* The voice parts in the arrangement with their ranges, in the order Tenor &rarr; Lead &rarr; Baritone &rarr; Bass.
 * The clefs to be used for the upper and lower systems of the arrangement, in basic [AABA notation](http://abcnotation.com/wiki/abc:standard:v2.0#clefs). Currently supported clefs are `treble-8` (male lead), `bass` (male bass), `treble` (female lead), and `bass+8` (female bass).
 
 An example configuration for female arrangements is in [examples/female.yaml](https://github.com/alexanderkoller/aaba/blob/master/examples/female.yaml). Feel free to make your own copy of one of these configuration files and edit it as you like.
