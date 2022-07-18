@@ -1,9 +1,11 @@
 ## Limitations
 
-AABA uses the ABC format, but not everything is supported
+AABA uses the ABC format, but not everything is supported.
 
 * Rests ("z") are not supported and are simply ignored for now (see [#9](https://github.com/alexanderkoller/aaba/issues/9)).
 * Ties ("-") are not supported and are simply ignored for now (see [#11](https://github.com/alexanderkoller/aaba/issues/11)).
+
+If you need a specific piece of ABC syntax supported, please [write an issue](https://github.com/alexanderkoller/aaba/issues) and attach an example ABC file.
 
 ## Chords
 
