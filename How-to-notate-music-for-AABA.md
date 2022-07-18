@@ -11,7 +11,7 @@ Chords are notated as follows:
 
 | Chord | Notation | Example |
 |-------|----------|---------|
-| major | <nothing> | "C" = C-E-G |
+| major | (nothing) | "C" = C-E-G |
 | sixth | 6 | "C6" = C-E-G-A |
 | dominant seventh | 7 | "C7" = C-E-G-Bb |
 | add-nine | add9 | "Cadd9" = C-E-G-D |
